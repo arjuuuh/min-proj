@@ -1,0 +1,8 @@
+Array
+(
+    [role] => listener
+    [firstname] => Asif
+    [lastname] => Azeez
+    [email] => asifvnm@123
+    [password] => 123
+)
